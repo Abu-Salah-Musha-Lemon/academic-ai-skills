@@ -4,11 +4,17 @@ description: Assess academic profiles, research target universities and
   portfolios, advise on publications, create tailored academic CVs, and
   build evidence-based development roadmaps.
 license: MIT
+
+name: academic-cv
+description: Assess academic profiles, research target universities and
+  programs, identify eligibility and profile gaps, improve research
+  portfolios, advise on publications, create tailored academic CVs, and
+  build evidence-based development roadmaps.
+license: MIT
 metadata:
-  author: Abu Salah Musha Lemon
+  author: "Abu Salah Musha Lemon"
   category: academic-research-and-applications
-  version: 1.0.0
-name: academic-profile-assistant
+  version: "0.0.1"
 ---
 
 # Academic Profile & CV Assistant
